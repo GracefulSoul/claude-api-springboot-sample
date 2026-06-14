@@ -1,0 +1,45 @@
+{
+  "groups": [
+    {
+      "name": "claude.api",
+      "type": "com.gracefulsoul.claude.config.ClaudeApiConfig",
+      "sourceType": "com.gracefulsoul.claude.config.ClaudeApiConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "claude.api.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.gracefulsoul.claude.config.ClaudeApiConfig"
+    },
+    {
+      "name": "claude.api.key",
+      "type": "java.lang.String",
+      "sourceType": "com.gracefulsoul.claude.config.ClaudeApiConfig"
+    },
+    {
+      "name": "claude.api.max-tokens",
+      "type": "java.lang.Integer",
+      "sourceType": "com.gracefulsoul.claude.config.ClaudeApiConfig"
+    },
+    {
+      "name": "claude.api.model",
+      "type": "java.lang.String",
+      "sourceType": "com.gracefulsoul.claude.config.ClaudeApiConfig"
+    },
+    {
+      "name": "claude.api.temperature",
+      "type": "java.lang.Double",
+      "sourceType": "com.gracefulsoul.claude.config.ClaudeApiConfig"
+    },
+    {
+      "name": "claude.api.version",
+      "type": "java.lang.String",
+      "sourceType": "com.gracefulsoul.claude.config.ClaudeApiConfig"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}
